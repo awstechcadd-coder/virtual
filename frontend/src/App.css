@@ -1,0 +1,5 @@
+ .schedule-btn:hover {
+  background-color: rgb(178, 9, 248) !important;
+  color: white !important; /* so text stays readable */
+  border-color: rgb(178, 9, 248) !important;
+}
